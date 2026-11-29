@@ -6,6 +6,9 @@ dist/
 /.agents/skills/archdia/.gitignore
 /.agents/skills/archdia/SKILL.md
 /.agents/skills/archdia/apm.yml
+/.agents/skills/beautiful-prose/LICENSE
+/.agents/skills/beautiful-prose/SKILL.md
+/.agents/skills/beautiful-prose/apm.yml
 /.agents/skills/bitbucket/.gitignore
 /.agents/skills/bitbucket/SKILL.md
 /.agents/skills/bitbucket/apm.yml
@@ -75,6 +78,9 @@ dist/
 /.claude/skills/archdia/.gitignore
 /.claude/skills/archdia/SKILL.md
 /.claude/skills/archdia/apm.yml
+/.claude/skills/beautiful-prose/LICENSE
+/.claude/skills/beautiful-prose/SKILL.md
+/.claude/skills/beautiful-prose/apm.yml
 /.claude/skills/bitbucket/.gitignore
 /.claude/skills/bitbucket/SKILL.md
 /.claude/skills/bitbucket/apm.yml
