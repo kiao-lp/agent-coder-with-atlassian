@@ -64,6 +64,51 @@ dependencies:
     .claude/skills/bitbucket/scripts/bitbucket_client.py: sha256:6537ea2e884d70bca8262882bc6b175ad9a390d750f4a1126e34a6946406f8a8
     .claude/skills/bitbucket/tests/test_bitbucket.py: sha256:9e9b7c04b8c793fd127d9b04d227ea84e03df059e0ed345293c18d5398e010c0
   content_hash: sha256:f75f702ee506dc42df3ecf7c3284e42952c326494959776757f20d7313b654b1
+- repo_url: kiao-lp/skill-confluence
+  alias: confluence
+  name: confluence
+  host: github.com
+  resolved_commit: db023909df133e6223b574b4138c2214a3e7afca
+  resolved_ref: v1.0.0
+  version: 1.0.0
+  package_type: hybrid
+  deployed_files:
+  - .agents/skills/confluence
+  - .agents/skills/confluence/.gitignore
+  - .agents/skills/confluence/SKILL.md
+  - .agents/skills/confluence/apm.yml
+  - .agents/skills/confluence/references/operations.md
+  - .agents/skills/confluence/references/setup.md
+  - .agents/skills/confluence/scripts/confluence.py
+  - .agents/skills/confluence/scripts/confluence_client.py
+  - .agents/skills/confluence/tests/test_confluence.py
+  - .claude/skills/confluence
+  - .claude/skills/confluence/.gitignore
+  - .claude/skills/confluence/SKILL.md
+  - .claude/skills/confluence/apm.yml
+  - .claude/skills/confluence/references/operations.md
+  - .claude/skills/confluence/references/setup.md
+  - .claude/skills/confluence/scripts/confluence.py
+  - .claude/skills/confluence/scripts/confluence_client.py
+  - .claude/skills/confluence/tests/test_confluence.py
+  deployed_file_hashes:
+    .agents/skills/confluence/.gitignore: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+    .agents/skills/confluence/SKILL.md: sha256:0fc5dfd8705ed206c8c22f762d874a6fe96e31b6647a93f70a955f78df0f1f82
+    .agents/skills/confluence/apm.yml: sha256:99f8a1bbbc70c29fc64813dac172521033849434eb9603149a5e9e1e62dbd05c
+    .agents/skills/confluence/references/operations.md: sha256:5fad9e1ecbe0a4613a38d26744f685d9227f9e9d0a686117d2b680f56b8191f6
+    .agents/skills/confluence/references/setup.md: sha256:f0f8dc61f0ffe50f8b48009bc1cdaed5c3f24c0db7a0f1e0155a27efb20733de
+    .agents/skills/confluence/scripts/confluence.py: sha256:ddb68b379530bb435e66f2db46e01fdc857b7ea64bc82d25b954d544ca30140c
+    .agents/skills/confluence/scripts/confluence_client.py: sha256:13474a0b7113b553b652bb73cf2a4f670d067e2df29244b053ac217f898dbc97
+    .agents/skills/confluence/tests/test_confluence.py: sha256:752fbea476871ccaa4e1c73609ae6e4bf3463b4736015856c8e3f689be9ea0ec
+    .claude/skills/confluence/.gitignore: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+    .claude/skills/confluence/SKILL.md: sha256:0fc5dfd8705ed206c8c22f762d874a6fe96e31b6647a93f70a955f78df0f1f82
+    .claude/skills/confluence/apm.yml: sha256:99f8a1bbbc70c29fc64813dac172521033849434eb9603149a5e9e1e62dbd05c
+    .claude/skills/confluence/references/operations.md: sha256:5fad9e1ecbe0a4613a38d26744f685d9227f9e9d0a686117d2b680f56b8191f6
+    .claude/skills/confluence/references/setup.md: sha256:f0f8dc61f0ffe50f8b48009bc1cdaed5c3f24c0db7a0f1e0155a27efb20733de
+    .claude/skills/confluence/scripts/confluence.py: sha256:ddb68b379530bb435e66f2db46e01fdc857b7ea64bc82d25b954d544ca30140c
+    .claude/skills/confluence/scripts/confluence_client.py: sha256:13474a0b7113b553b652bb73cf2a4f670d067e2df29244b053ac217f898dbc97
+    .claude/skills/confluence/tests/test_confluence.py: sha256:752fbea476871ccaa4e1c73609ae6e4bf3463b4736015856c8e3f689be9ea0ec
+  content_hash: sha256:aa01ff5456c206d4a7a7cd1f27d1bb3abba4844bb8f21b87361ecdbb611e4880
 - repo_url: kiao-lp/skill-jira
   alias: jira
   name: jira
@@ -564,7 +609,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:af5773e8fdf12311c2e5933d3231ae19dd94836a136d67c4ff188327699215bf
+  content_hash: sha256:25e8494af650c23235018865a86714129e7f0b98945f88965bf66532096ebc13
 - kind: project-relative
   target: claude
   value: .claude/agents/agent-coder.md
@@ -754,6 +799,87 @@ deployments:
   - kiao-lp/agent-coder/.apm/resources/coder-guidance
   active_owner: kiao-lp/agent-coder/.apm/resources/coder-guidance
   content_hash: sha256:e727ae0ff61f929fe3954d064cd15b63f2796c7a241ee18784b22608009ca6ba
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:0fc5dfd8705ed206c8c22f762d874a6fe96e31b6647a93f70a955f78df0f1f82
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:99f8a1bbbc70c29fc64813dac172521033849434eb9603149a5e9e1e62dbd05c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/references/operations.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:5fad9e1ecbe0a4613a38d26744f685d9227f9e9d0a686117d2b680f56b8191f6
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/references/setup.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:f0f8dc61f0ffe50f8b48009bc1cdaed5c3f24c0db7a0f1e0155a27efb20733de
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/scripts/confluence.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:ddb68b379530bb435e66f2db46e01fdc857b7ea64bc82d25b954d544ca30140c
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/scripts/confluence_client.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:13474a0b7113b553b652bb73cf2a4f670d067e2df29244b053ac217f898dbc97
+- kind: project-relative
+  target: claude
+  value: .claude/skills/confluence/tests/test_confluence.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:752fbea476871ccaa4e1c73609ae6e4bf3463b4736015856c8e3f689be9ea0ec
 - kind: project-relative
   target: claude
   value: .claude/skills/hybridflow
@@ -1530,6 +1656,87 @@ deployments:
   content_hash: sha256:e727ae0ff61f929fe3954d064cd15b63f2796c7a241ee18784b22608009ca6ba
 - kind: project-relative
   target: codex
+  value: .agents/skills/confluence
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:0fc5dfd8705ed206c8c22f762d874a6fe96e31b6647a93f70a955f78df0f1f82
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:99f8a1bbbc70c29fc64813dac172521033849434eb9603149a5e9e1e62dbd05c
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/references/operations.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:5fad9e1ecbe0a4613a38d26744f685d9227f9e9d0a686117d2b680f56b8191f6
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/references/setup.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:f0f8dc61f0ffe50f8b48009bc1cdaed5c3f24c0db7a0f1e0155a27efb20733de
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/scripts/confluence.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:ddb68b379530bb435e66f2db46e01fdc857b7ea64bc82d25b954d544ca30140c
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/scripts/confluence_client.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:13474a0b7113b553b652bb73cf2a4f670d067e2df29244b053ac217f898dbc97
+- kind: project-relative
+  target: codex
+  value: .agents/skills/confluence/tests/test_confluence.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-confluence
+  active_owner: kiao-lp/skill-confluence
+  content_hash: sha256:752fbea476871ccaa4e1c73609ae6e4bf3463b4736015856c8e3f689be9ea0ec
+- kind: project-relative
+  target: codex
   value: .agents/skills/hybridflow
   runtime: null
   scope: project
@@ -2148,7 +2355,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:01a7a4402982a259cbae08b3fba793d378ac4eb433a6c9dd54ebc6be535488b2
+  content_hash: sha256:7799eec4a4dcf9d4d5df93ab263940c33bd9b099a9f01c461767568a0f2df46d
 - kind: project-relative
   target: codex
   value: .codex/agents/agent-coder.toml
@@ -2320,5 +2527,5 @@ local_deployed_files:
 - .claude/agents/agent-coder-with-atlassian.md
 - .codex/agents/agent-coder-with-atlassian.toml
 local_deployed_file_hashes:
-  .claude/agents/agent-coder-with-atlassian.md: sha256:af5773e8fdf12311c2e5933d3231ae19dd94836a136d67c4ff188327699215bf
-  .codex/agents/agent-coder-with-atlassian.toml: sha256:01a7a4402982a259cbae08b3fba793d378ac4eb433a6c9dd54ebc6be535488b2
+  .claude/agents/agent-coder-with-atlassian.md: sha256:25e8494af650c23235018865a86714129e7f0b98945f88965bf66532096ebc13
+  .codex/agents/agent-coder-with-atlassian.toml: sha256:7799eec4a4dcf9d4d5df93ab263940c33bd9b099a9f01c461767568a0f2df46d
