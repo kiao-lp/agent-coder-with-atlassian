@@ -158,6 +158,51 @@ dependencies:
     .claude/skills/jira/scripts/jira_output.py: sha256:6de9206f2f96e04a87ef4f7b9a3ac5f02808b8621bb1e415b98ea3ebee82d6ff
     .claude/skills/jira/tests/test_jira.py: sha256:9e9a5957429a6e3022a66b5ce26e28e96c1b1ec0fd3f77705c834cdfd28375b7
   content_hash: sha256:a266c904258793aac5d27a1b093ad6b3f46375e60030bfe79f0c4740e348407d
+- repo_url: kiao-lp/skill-sharepoint
+  alias: sharepoint
+  name: sharepoint
+  host: github.com
+  resolved_commit: fefef509837a624c3fa6fe9ff723cb763dc66578
+  resolved_ref: v1.0.0
+  version: 1.0.0
+  package_type: hybrid
+  deployed_files:
+  - .agents/skills/sharepoint
+  - .agents/skills/sharepoint/.gitignore
+  - .agents/skills/sharepoint/SKILL.md
+  - .agents/skills/sharepoint/apm.yml
+  - .agents/skills/sharepoint/references/operations.md
+  - .agents/skills/sharepoint/references/setup.md
+  - .agents/skills/sharepoint/scripts/sharepoint.py
+  - .agents/skills/sharepoint/scripts/sharepoint_client.py
+  - .agents/skills/sharepoint/tests/test_sharepoint.py
+  - .claude/skills/sharepoint
+  - .claude/skills/sharepoint/.gitignore
+  - .claude/skills/sharepoint/SKILL.md
+  - .claude/skills/sharepoint/apm.yml
+  - .claude/skills/sharepoint/references/operations.md
+  - .claude/skills/sharepoint/references/setup.md
+  - .claude/skills/sharepoint/scripts/sharepoint.py
+  - .claude/skills/sharepoint/scripts/sharepoint_client.py
+  - .claude/skills/sharepoint/tests/test_sharepoint.py
+  deployed_file_hashes:
+    .agents/skills/sharepoint/.gitignore: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+    .agents/skills/sharepoint/SKILL.md: sha256:1757ef0182bb53f6b66e9a72cac95300557410d7563e02a96b415d11c858fab3
+    .agents/skills/sharepoint/apm.yml: sha256:bb2f9fda44ca1610cf66738f8bb861780a36a0a7dd2a33c4fbeb0a3317cbe316
+    .agents/skills/sharepoint/references/operations.md: sha256:a04047bdf9ddab746aa6c08cdbc73e2c10bbc8bd4beda3fa98fcd60fcd4d3b81
+    .agents/skills/sharepoint/references/setup.md: sha256:66e5a63371f79fa3ee2c9379b551e02cdf5f79b19d31b6d63874a90a975c4efd
+    .agents/skills/sharepoint/scripts/sharepoint.py: sha256:2214e2840587a65a5d06fe86dec0f129c1e690678b476ff89f285980bffbbf1b
+    .agents/skills/sharepoint/scripts/sharepoint_client.py: sha256:6258edbe52c326fc98acb5facb65c20581619c6bda21669e0a6031adfc5f0f95
+    .agents/skills/sharepoint/tests/test_sharepoint.py: sha256:c6231bb14f88cb1897979fd0dee31d6f50978f567120375d30f0dc71f95cab5d
+    .claude/skills/sharepoint/.gitignore: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+    .claude/skills/sharepoint/SKILL.md: sha256:1757ef0182bb53f6b66e9a72cac95300557410d7563e02a96b415d11c858fab3
+    .claude/skills/sharepoint/apm.yml: sha256:bb2f9fda44ca1610cf66738f8bb861780a36a0a7dd2a33c4fbeb0a3317cbe316
+    .claude/skills/sharepoint/references/operations.md: sha256:a04047bdf9ddab746aa6c08cdbc73e2c10bbc8bd4beda3fa98fcd60fcd4d3b81
+    .claude/skills/sharepoint/references/setup.md: sha256:66e5a63371f79fa3ee2c9379b551e02cdf5f79b19d31b6d63874a90a975c4efd
+    .claude/skills/sharepoint/scripts/sharepoint.py: sha256:2214e2840587a65a5d06fe86dec0f129c1e690678b476ff89f285980bffbbf1b
+    .claude/skills/sharepoint/scripts/sharepoint_client.py: sha256:6258edbe52c326fc98acb5facb65c20581619c6bda21669e0a6031adfc5f0f95
+    .claude/skills/sharepoint/tests/test_sharepoint.py: sha256:c6231bb14f88cb1897979fd0dee31d6f50978f567120375d30f0dc71f95cab5d
+  content_hash: sha256:59aebc5e4cce1006de5798d090b8bfcf1c83659dfae79d536304904e47402576
 - repo_url: kiao-lp/skill-xray
   alias: xray
   name: xray
@@ -609,7 +654,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:25e8494af650c23235018865a86714129e7f0b98945f88965bf66532096ebc13
+  content_hash: sha256:f696268050f284a14ff0414c0f51c0466a483fba4449c93f8f6932869fc7bb24
 - kind: project-relative
   target: claude
   value: .claude/agents/agent-coder.md
@@ -1339,6 +1384,87 @@ deployments:
   - kiao-lp/skill-mindmap
   active_owner: kiao-lp/skill-mindmap
   content_hash: sha256:f3be5d5154311c6ee2ba6a6f1b0ceec67ff63e8afa804b6523e2aecb988cc911
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: null
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:1757ef0182bb53f6b66e9a72cac95300557410d7563e02a96b415d11c858fab3
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:bb2f9fda44ca1610cf66738f8bb861780a36a0a7dd2a33c4fbeb0a3317cbe316
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/references/operations.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:a04047bdf9ddab746aa6c08cdbc73e2c10bbc8bd4beda3fa98fcd60fcd4d3b81
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/references/setup.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:66e5a63371f79fa3ee2c9379b551e02cdf5f79b19d31b6d63874a90a975c4efd
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/scripts/sharepoint.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:2214e2840587a65a5d06fe86dec0f129c1e690678b476ff89f285980bffbbf1b
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/scripts/sharepoint_client.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:6258edbe52c326fc98acb5facb65c20581619c6bda21669e0a6031adfc5f0f95
+- kind: project-relative
+  target: claude
+  value: .claude/skills/sharepoint/tests/test_sharepoint.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:c6231bb14f88cb1897979fd0dee31d6f50978f567120375d30f0dc71f95cab5d
 - kind: project-relative
   target: claude
   value: .claude/skills/template-lang
@@ -2196,6 +2322,87 @@ deployments:
   content_hash: sha256:f3be5d5154311c6ee2ba6a6f1b0ceec67ff63e8afa804b6523e2aecb988cc911
 - kind: project-relative
   target: codex
+  value: .agents/skills/sharepoint
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: null
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/.gitignore
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:32dae3052f331ee34d628ef535709b301259a45df7c7522c4d35dcf49873f00b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:1757ef0182bb53f6b66e9a72cac95300557410d7563e02a96b415d11c858fab3
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/apm.yml
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:bb2f9fda44ca1610cf66738f8bb861780a36a0a7dd2a33c4fbeb0a3317cbe316
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/references/operations.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:a04047bdf9ddab746aa6c08cdbc73e2c10bbc8bd4beda3fa98fcd60fcd4d3b81
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/references/setup.md
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:66e5a63371f79fa3ee2c9379b551e02cdf5f79b19d31b6d63874a90a975c4efd
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/scripts/sharepoint.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:2214e2840587a65a5d06fe86dec0f129c1e690678b476ff89f285980bffbbf1b
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/scripts/sharepoint_client.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:6258edbe52c326fc98acb5facb65c20581619c6bda21669e0a6031adfc5f0f95
+- kind: project-relative
+  target: codex
+  value: .agents/skills/sharepoint/tests/test_sharepoint.py
+  runtime: null
+  scope: project
+  owners:
+  - kiao-lp/skill-sharepoint
+  active_owner: kiao-lp/skill-sharepoint
+  content_hash: sha256:c6231bb14f88cb1897979fd0dee31d6f50978f567120375d30f0dc71f95cab5d
+- kind: project-relative
+  target: codex
   value: .agents/skills/template-lang
   runtime: null
   scope: project
@@ -2355,7 +2562,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:7799eec4a4dcf9d4d5df93ab263940c33bd9b099a9f01c461767568a0f2df46d
+  content_hash: sha256:76df44851b9f9b400890895e9dac4ab43de4a7a1c42099c64c34dd23a62149e7
 - kind: project-relative
   target: codex
   value: .codex/agents/agent-coder.toml
@@ -2527,5 +2734,5 @@ local_deployed_files:
 - .claude/agents/agent-coder-with-atlassian.md
 - .codex/agents/agent-coder-with-atlassian.toml
 local_deployed_file_hashes:
-  .claude/agents/agent-coder-with-atlassian.md: sha256:25e8494af650c23235018865a86714129e7f0b98945f88965bf66532096ebc13
-  .codex/agents/agent-coder-with-atlassian.toml: sha256:7799eec4a4dcf9d4d5df93ab263940c33bd9b099a9f01c461767568a0f2df46d
+  .claude/agents/agent-coder-with-atlassian.md: sha256:f696268050f284a14ff0414c0f51c0466a483fba4449c93f8f6932869fc7bb24
+  .codex/agents/agent-coder-with-atlassian.toml: sha256:76df44851b9f9b400890895e9dac4ab43de4a7a1c42099c64c34dd23a62149e7

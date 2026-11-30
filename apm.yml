@@ -1,6 +1,6 @@
 name: agent-coder-with-atlassian
-version: 1.3.0
-description: Handles complex coding work involving Jira, Confluence, Bitbucket or Xray.
+version: 1.4.0
+description: Handles complex coding work involving Jira, Confluence, Bitbucket, Xray or SharePoint.
 targets:
     - codex
     - claude
@@ -21,4 +21,7 @@ dependencies:
           ref: v1.0.0
         - alias: xray
           git: git@github.com:kiao-lp/skill-xray.git
+          ref: v1.0.0
+        - alias: sharepoint
+          git: https://github.com/kiao-lp/skill-sharepoint.git
           ref: v1.0.0
