@@ -1,5 +1,5 @@
 name: agent-coder-with-atlassian
-version: 1.7.0
+version: 1.8.0
 description: Handles complex coding work involving Jira, Confluence, Bitbucket, Xray or SharePoint.
 targets:
     - codex
@@ -9,7 +9,7 @@ dependencies:
         - git: git@github.com:kiao-lp/mcp-files.git
           ref: v1.0.1
         - git: https://github.com/kiao-lp/agent-coder.git
-          ref: v1.7.0
+          ref: v1.8.0
         - alias: jira
           git: https://github.com/kiao-lp/skill-jira.git
           ref: v1.0.0
